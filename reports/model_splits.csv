@@ -1,0 +1,4 @@
+split,customers,first_acquired,last_acquired,last_label_matures,target_mean_gbp
+train,1609,2010-03-01,2010-08-31,2010-11-29,180.68328776
+selection,271,2010-12-01,2011-02-28,2011-05-29,155.66841328
+test,316,2011-06-01,2011-08-31,2011-11-29,310.29750000
